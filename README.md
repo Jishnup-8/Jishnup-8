@@ -16,9 +16,13 @@ A Passionate Python Full Stack Developer from India 🇮🇳
 
 🌱 Currently learning **Advanced Django ,Reactjs **
 
+🧩 Exploring Python functions, OOP, inheritance, and exception handling
+
 ⚡ Passionate about building scalable and responsive web applications.
 
 🎯 Interested in Full Stack Development, APIs, and Modern Web Technologies.
+
+🔌 Exploring REST API integration and Fetch
 
 📫 Reach me: **jishnup8089@gmail.com**
 
