@@ -90,7 +90,7 @@ A Passionate Python Full Stack Developer from India 🇮🇳
 
 ## 💡 Quote
 
-> **"Code. Learn. Build. Repeat."**
+> **"Code. Learn. improving. Build. Repeat."**
 
 ---
 
